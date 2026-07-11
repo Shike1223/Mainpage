@@ -40,7 +40,7 @@ social:
   link: https://scholar.google.com/citations?user=8Nm_CFEAAAAJ&hl=en
 - icon: cv
   icon_pack: ai
-  link: https://docs.google.com/document/d/1wHGdqfv7OjW1lH6FhLWNqteiuxlsKP7e/edit#
+  link: https://drive.google.com/file/d/1JCURlnPYw5kaFncfuO7d45rUMl-BknKX/view?usp=sharing
 superuser: true
 title: Shike Zhang
 ---
